@@ -1,0 +1,28 @@
+/* src/BookCard.css */
+
+.book-card{
+  background: var(--card-bg);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(2,6,23,0.35);
+  text-align:left;
+  transition:transform .22s ease, box-shadow .22s ease;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.book-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 16px 40px rgba(2,6,23,0.45)}
+.book-card.open{box-shadow:0 20px 50px rgba(2,6,23,0.5)}
+
+.card-header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.book-card h2{margin:0;font-size:18px;color:#071129}
+.meta{margin:0;color:var(--muted);font-size:13px}
+.badge{background:linear-gradient(90deg,var(--accent),#06b6d4);color:#fff;padding:6px 10px;border-radius:999px;font-size:12px}
+
+.desc{margin:0;color:#0b1220;font-size:14px;line-height:1.45}
+
+.card-footer{display:flex;justify-content:flex-end}
+.more-btn{background:transparent;border:0;color:var(--accent);padding:6px 8px;border-radius:8px;cursor:pointer;font-weight:600}
+.more-btn:hover{text-decoration:underline}

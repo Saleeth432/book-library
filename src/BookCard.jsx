@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "./BookCard.css";
 
 function BookCard({ title, author, genre, year, description }) {

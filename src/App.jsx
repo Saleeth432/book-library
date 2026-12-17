@@ -105,9 +105,9 @@ function App() {
       </div>
 
       <div className="books-list">
-        {filteredBooks.map((book, index) => (
+        {filteredBooks.map(book => (
           <BookCard
-            key={index}
+            key={`${book.title}-${book.author}`}
             title={book.title}
             author={book.author}
             genre={book.genre}
